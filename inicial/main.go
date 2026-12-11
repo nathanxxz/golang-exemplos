@@ -1,0 +1,7 @@
+package inicial
+
+import "fmt"
+
+func main(){
+	fmt.Println("Hello word")
+}
